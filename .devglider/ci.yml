@@ -22,7 +22,7 @@ jobs:
       - build
     stages:
       - run: |
-          sleep 600
+          sleep 6
           echo "hello build hi there"
           echo "hello steve k"
           echo "trishna"
