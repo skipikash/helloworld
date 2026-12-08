@@ -11,7 +11,7 @@ triggers:
 jobs:
   build:
     runner:
-      image: pythonDSvzxvdvasdv:3.11
+      image: pythonDSvzxvdvasd:3.11
     stages:
       - run: python --version
       - run: |
