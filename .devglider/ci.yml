@@ -26,6 +26,6 @@ jobs:
           echo "hello build hi there"
           echo "hello steve k"
           echo "${{ secret.TRISHNAK }}"
-          echo "trishna"
+          echo "trishnak"
           echo "whats up?"
           sleep 15
